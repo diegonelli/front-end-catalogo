@@ -16,3 +16,5 @@ Por conta do tempo reduzido, não consegui remover completamente os resquícios 
 
 ```bash
 npm install --legacy-peer-deps
+
+obs: As imagens e funcionalidades escolhidas foram para fins de avaliação, como deleção em massa e edição de item
